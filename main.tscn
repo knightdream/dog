@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://b4gosek8cai0t"]
+
+[ext_resource type="Script" uid="uid://dfnjfyyp4oc5f" path="res://main.gd" id="1"]
+
+[node name="SaveTheDog" type="Node2D" unique_id=1696871060]
+script = ExtResource("1")
